@@ -34,7 +34,7 @@ My goal is to keep learning, experiment with new technologies and build applicat
 
 </td>
 <td width="35%" align="center" valign="middle">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="Developer coding animation" />
+  <img src="./developer-girl.png" width="300" alt="Cute girl coding at her desk" />
 </td>
 </tr>
 </table>
