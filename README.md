@@ -127,12 +127,11 @@ A responsive company website showcasing engineering services, manufacturing capa
 <h2 align="center">📊 GitHub Overview</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=renugc9922&show_icons=true&hide_border=true&title_color=C58F94&icon_color=C9A78D&text_color=8C7777&bg_color=FFF9F6" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=renugc9922&layout=compact&hide_border=true&title_color=C58F94&text_color=8C7777&bg_color=FFF9F6" height="165" alt="Top languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=renugc9922&hide_border=true&background=FFF9F6&ring=C58F94&fire=C9A78D&currStreakLabel=C58F94&sideLabels=8C7777&dates=8C7777" width="70%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=renugc9922&hide_border=true&background=FFF9F6&ring=C58F94&fire=C9A78D&currStreakLabel=C58F94&sideLabels=8C7777&dates=8C7777" width="70%" alt="GitHub contribution streak" />
+  <i>More of my activity and contributions can be explored directly on my GitHub profile.</i>
 </p>
 
 ---
